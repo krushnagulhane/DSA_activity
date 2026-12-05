@@ -1,0 +1,7 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+freedox
+freedox_cli
